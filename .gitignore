@@ -1,0 +1,50 @@
+# Environment variables & secrets (keep .env.example templates)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python virtual environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded user files (keep directory placeholder)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Pretrained ML model weights / cache files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.h5
+*.ckpt
+
+# Node.js & frontend build artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+npm-debug.log*
+
+# Logs, OS & editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
